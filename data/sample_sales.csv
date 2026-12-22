@@ -1,0 +1,61 @@
+order_id,date,city,product,quantity,unit_price_inr,revenue_inr
+41,2026-01-01,Gurugram,Headphones,5,1499,7495
+53,2026-01-01,Delhi,Headphones,2,1499,2998
+43,2026-01-02,Noida,Backpack,2,899,1798
+4,2026-01-03,Noida,Notebook,1,120,120
+10,2026-01-03,Meerut,Backpack,1,899,899
+32,2026-01-03,Meerut,Water Bottle,5,299,1495
+44,2026-01-03,Meerut,Headphones,1,1499,1499
+51,2026-01-03,Gurugram,Pen,2,40,80
+54,2026-01-03,Delhi,Notebook,2,120,240
+13,2026-01-04,Meerut,Water Bottle,5,299,1495
+42,2026-01-04,Gurugram,Water Bottle,1,299,299
+2,2026-01-05,Delhi,Pen,2,40,80
+9,2026-01-05,Noida,Backpack,3,899,2697
+27,2026-01-05,Noida,Pen,3,40,120
+31,2026-01-05,Noida,Notebook,1,120,120
+21,2026-01-06,Meerut,Headphones,2,1499,2998
+56,2026-01-07,Noida,Backpack,4,899,3596
+58,2026-01-07,Delhi,Water Bottle,4,299,1196
+23,2026-01-08,Delhi,Backpack,1,899,899
+24,2026-01-09,Delhi,Backpack,4,899,3596
+28,2026-01-09,Meerut,Headphones,5,1499,7495
+14,2026-01-10,Gurugram,Notebook,5,120,600
+19,2026-01-12,Noida,Pen,3,40,120
+29,2026-01-12,Noida,Headphones,4,1499,5996
+59,2026-01-12,Meerut,Notebook,4,120,480
+26,2026-01-13,Meerut,Pen,4,40,160
+36,2026-01-14,Noida,Notebook,3,120,360
+18,2026-01-15,Gurugram,Water Bottle,3,299,897
+33,2026-01-15,Gurugram,Water Bottle,5,299,1495
+50,2026-01-15,Delhi,Water Bottle,5,299,1495
+30,2026-01-16,Delhi,Pen,5,40,200
+57,2026-01-16,Noida,Headphones,5,1499,7495
+38,2026-01-17,Delhi,Headphones,2,1499,2998
+55,2026-01-17,Noida,Backpack,1,899,899
+46,2026-01-18,Noida,Pen,4,40,160
+52,2026-01-18,Noida,Notebook,5,120,600
+3,2026-01-19,Meerut,Headphones,1,1499,1499
+7,2026-01-19,Gurugram,Pen,4,40,160
+5,2026-01-20,Delhi,Pen,5,40,200
+20,2026-01-20,Noida,Backpack,1,899,899
+39,2026-01-20,Noida,Backpack,5,899,4495
+22,2026-01-21,Noida,Water Bottle,3,299,897
+34,2026-01-22,Delhi,Headphones,1,1499,1499
+49,2026-01-22,Gurugram,Backpack,4,899,3596
+6,2026-01-23,Meerut,Headphones,2,1499,2998
+8,2026-01-23,Meerut,Notebook,2,120,240
+15,2026-01-23,Delhi,Headphones,2,1499,2998
+25,2026-01-23,Gurugram,Pen,5,40,200
+1,2026-01-24,Gurugram,Notebook,1,120,120
+37,2026-01-24,Gurugram,Water Bottle,1,299,299
+16,2026-01-25,Gurugram,Notebook,2,120,240
+35,2026-01-25,Gurugram,Headphones,3,1499,4497
+40,2026-01-25,Noida,Pen,3,40,120
+45,2026-01-25,Noida,Notebook,5,120,600
+48,2026-01-25,Noida,Pen,5,40,200
+12,2026-01-26,Delhi,Headphones,3,1499,4497
+11,2026-01-28,Gurugram,Notebook,3,120,360
+17,2026-01-28,Delhi,Notebook,2,120,240
+47,2026-01-28,Meerut,Backpack,5,899,4495
+60,2026-01-28,Delhi,Water Bottle,4,299,1196
